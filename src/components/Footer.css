@@ -1,0 +1,63 @@
+.footer {
+  background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+  color: #fff;
+  margin-top: auto;
+}
+
+.footer h5,
+.footer h6 {
+  color: #fff;
+}
+
+.footer-link {
+  color: #bdc3c7;
+  text-decoration: none;
+  transition: color 0.3s ease, transform 0.3s ease;
+  display: inline-block;
+}
+
+.footer-link:hover {
+  color: #ffa500;
+  transform: translateX(5px);
+}
+
+.social-icon {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  color: #fff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+  background: linear-gradient(135deg, #ff6b6b, #ffa500);
+  transform: translateY(-5px) scale(1.1);
+  color: #fff;
+}
+
+.footer .form-control {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+.footer .form-control::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.footer .form-control:focus {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: #ffa500;
+  color: #fff;
+  box-shadow: 0 0 0 0.2rem rgba(255, 165, 0, 0.25);
+}
+
+.footer hr {
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
